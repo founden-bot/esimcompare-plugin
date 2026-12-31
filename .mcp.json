@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "esimcompare": {
+      "type": "http",
+      "url": "https://esimcompare.co/api/mcp/claude"
+    }
+  }
+}
