@@ -1,0 +1,15 @@
+{
+  "name": "esimcompare",
+  "description": "eSIMCompare official plugin: live travel eSIM prices across 150+ providers and 220+ destinations, verified promo codes, and carrier roaming bill-shock comparisons.",
+  "owner": {
+    "name": "eSIMCompare",
+    "email": "hello@esimcompare.co"
+  },
+  "plugins": [
+    {
+      "name": "esimcompare",
+      "source": "./",
+      "description": "Compare live travel eSIM plans, multi-country regional packs, verified reader promo codes, hotspot support, local phone numbers, cruise ship eSIMs, and carrier roaming savings. Read-only, no API key."
+    }
+  ]
+}
