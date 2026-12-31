@@ -1,0 +1,28 @@
+{
+  "name": "esimcompare",
+  "version": "1.11.1",
+  "description": "Compare live travel eSIM prices across 150+ providers in 220+ destinations and multi-country regions: verified reader promo codes, unlimited and hotspot filters, local phone numbers, cruise ship eSIMs, and 27-carrier roaming bill-shock savings. Read-only, no account or API key.",
+  "author": {
+    "name": "eSIMCompare",
+    "email": "hello@esimcompare.co"
+  },
+  "homepage": "https://esimcompare.co/data#mcp",
+  "repository": "https://github.com/founden-bot/esimcompare-plugin",
+  "license": "MIT",
+  "keywords": [
+    "esim",
+    "travel-esim",
+    "roaming",
+    "travel",
+    "mobile-data",
+    "promo-codes",
+    "price-comparison",
+    "cruise-esim",
+    "hotspot",
+    "mcp",
+    "grok",
+    "cursor"
+  ],
+  "privacyPolicyUrl": "https://esimcompare.co/legal/privacy",
+  "termsOfServiceUrl": "https://esimcompare.co/legal/terms"
+}
