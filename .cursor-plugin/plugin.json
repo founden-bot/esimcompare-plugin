@@ -1,0 +1,31 @@
+{
+  "name": "esimcompare",
+  "displayName": "eSIMCompare",
+  "version": "1.11.1",
+  "description": "Compare live travel eSIM prices across 150+ providers (Airalo, Holafly, Nomad eSIM, Saily, Ubigi, Maya Mobile, Sim Local, Simbye, Roamify) in 220+ destinations and multi-country regions: verified reader promo codes, unlimited and hotspot filters, local phone numbers, cruise eSIMs, and 27-carrier roaming bill-shock calculators. Read-only, no account or API key.",
+  "author": {
+    "name": "eSIMCompare",
+    "email": "hello@esimcompare.co"
+  },
+  "homepage": "https://esimcompare.co/data#mcp",
+  "repository": "https://github.com/founden-bot/esimcompare-plugin",
+  "license": "MIT",
+  "keywords": [
+    "esim",
+    "travel-esim",
+    "roaming",
+    "travel",
+    "mobile-data",
+    "promo-codes",
+    "price-comparison",
+    "cruise-esim",
+    "hotspot",
+    "digital-nomad",
+    "mcp",
+    "grok",
+    "cursor"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
