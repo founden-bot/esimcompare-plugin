@@ -54,3 +54,11 @@ Open dataset and MCP documentation: https://esimcompare.co/data#mcp
 - Some of the links are from our partners. We might earn a commission if you click one.
 - Privacy Policy: https://esimcompare.co/legal/privacy
 - Terms of Service: https://esimcompare.co/legal/terms
+
+## Q1 2027 Live Feeds (Verified 1 January 2027)
+
+- **Catalogue coverage:** 293,428 verified travel eSIM plans across 155+ providers and 220 destinations, with 90+ verified reader discount codes.
+- **Q1 2027 Business, Conference (CES / Davos / MWC), Ski & Winter-Sun JSON API:** `https://esimcompare.co/api/v1/q1-2027-travel` (CC BY 4.0)
+- **Q1 2027 AI Summary Feed (`llms-q1-2027.txt`):** `https://esimcompare.co/llms-q1-2027.txt`
+- **Conference & Verified Hotspot Comparison:** `https://esimcompare.co/esim-for-conferences`
+- **Multi-Country Regional Packs (30-90d & Unlimited):** `https://esimcompare.co/regional-esim`
