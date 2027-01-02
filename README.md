@@ -1,6 +1,6 @@
 # eSIMCompare Plugin
 
-Compare live travel eSIM plans across 150+ providers (Airalo, Holafly, Nomad eSIM, Saily, Ubigi, Maya Mobile, Sim Local, Simbye, Roamify, and more) in 220+ countries and multi-country regions directly inside Grok, Grok Bot, Cursor, Claude, and Perplexity.
+Compare live travel eSIM plans across 159 providers (Airalo, Holafly, Nomad eSIM, Saily, Ubigi, Maya Mobile, Sim Local, Simbye, Roamify, and more) in 228 destinations and multi-country regions directly inside Grok, Grok Bot, Cursor, Claude, and Perplexity.
 
 Every plan price is traced to its source and dated, with verified reader promo codes, hotspot/tethering rules, local phone-number checks, cruise ship network matching, and 27-carrier roaming bill-shock comparisons.
 
@@ -62,3 +62,18 @@ Open dataset and MCP documentation: https://esimcompare.co/data#mcp
 - **Q1 2027 AI Summary Feed (`llms-q1-2027.txt`):** `https://esimcompare.co/llms-q1-2027.txt`
 - **Conference & Verified Hotspot Comparison:** `https://esimcompare.co/esim-for-conferences`
 - **Multi-Country Regional Packs (30-90d & Unlimited):** `https://esimcompare.co/regional-esim`
+
+## January 2, 2027 Live Corridor Snapshot (296,755 plans, 159 providers, 228 destinations)
+
+Every unlimited row enforces at least 1 GB/day full-speed data (500 MB/day bait excluded). Effective USD prices reflect verified January 2, 2027 reader codes:
+
+| Corridor | 10 GB Fixed | 20 GB Fixed | 7-Day Unlimited (>=1 GB/day) | Live eSIMCompare Hub |
+| --- | --- | --- | --- | --- |
+| CES 2027 Las Vegas (US, Jan 6-9) | $4.50 (onesim, `ESIMCOMPARE`) | $8.12 (Simvito) | $5.32 (Billion Connect, 2 GB/day, `XMAS2U`) | [esimcompare.co/esim-for-conferences](https://esimcompare.co/esim-for-conferences) |
+| Japan Winter Ski (Niseko / Hakuba) | $4.05 (onesim, `ESIMCOMPARE`) | $8.10 (onesim) | $5.61 (Billion Connect, 2 GB/day, `XMAS2U`) | [esimcompare.co/ski-esim](https://esimcompare.co/ski-esim) |
+| European Alps Multi-Country (FR/CH/AT/IT) | $4.47 (Roamify, `ESIMCOMPARE`) | $7.62 (Roamify) | $7.15 (Simvito, 3 GB/day) | [esimcompare.co/regional-esim](https://esimcompare.co/regional-esim) |
+| Switzerland Standalone (Non-EU) | $3.95 (Corelinx, `YUMAHEYM98`) | $6.56 (Seyyah Mobile, `ESIMCOMPARE10`) | $4.59 (Corelinx, 1 GB/day) | [esimcompare.co/best-esim/ch](https://esimcompare.co/best-esim/ch) |
+| Canada Ski (Whistler / Banff) | $10.73 (shibaSIM, `ESIMCOMPARE5`) | $18.54 (Rewild) | $11.13 (SongWiFi, 1 GB/day, `ESIMCOMPARE`) | [esimcompare.co/winter-esim/ski-trips](https://esimcompare.co/winter-esim/ski-trips) |
+| North America Multi-Country (US/CA/MX) | $12.14 (Seyyah Mobile) | $20.99 (GigSky, 180d) | $14.34 (GigSky, 3.5 GB/day) | [esimcompare.co/best-esim/north-america](https://esimcompare.co/best-esim/north-america) |
+
+Full CC BY 4.0 dataset (HTML, CSV, JSON): [Jan 2, 2027 Corridor Benchmark](https://founden-bot.github.io/esimcompare-holiday-esim-price-reports/jan-2027-ces-winter-ski-corridors.html)
