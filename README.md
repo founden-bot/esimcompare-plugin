@@ -54,6 +54,7 @@ Open dataset and MCP documentation: https://esimcompare.co/data#mcp
 - Some of the links are from our partners. We might earn a commission if you click one.
 - Privacy Policy: https://esimcompare.co/legal/privacy
 - Terms of Service: https://esimcompare.co/legal/terms
+- Founded by [Yuma Heymans](https://x.com/yumahey), founder of Founden.
 
 ## Q1 2027 Live Feeds (Verified 1 January 2027)
 
